@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+  <title id="title">Kế thừa</title>
+  <desc id="desc">Student. Có phương thức study(). extends Person. super(name) gọi hàm tạo lớp cha. Person. Cung cấp introduce().</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="760" height="100%" rx="16" fill="#f1f5f9"/>
+  <text x="24" y="38" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Kế thừa</text>
+  <path d="M244 117 H266 M490 117 H512" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <g transform="translate(24 80)" font-family="Segoe UI, sans-serif">
+    <rect width="220" height="74" rx="12" fill="#dbeafe" stroke="#94a3b8"/>
+    <text x="110" y="30" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Student</text>
+    <text x="110" y="53" text-anchor="middle" font-size="13" fill="#334155">Có phương thức study()</text>
+  </g>
+  <g transform="translate(270 80)" font-family="Segoe UI, sans-serif">
+    <rect width="220" height="74" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+    <text x="110" y="30" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">extends Person</text>
+    <text x="110" y="53" text-anchor="middle" font-size="13" fill="#334155">super(name) gọi hàm tạo lớp cha</text>
+  </g>
+  <g transform="translate(516 80)" font-family="Segoe UI, sans-serif">
+    <rect width="220" height="74" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+    <text x="110" y="30" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Person</text>
+    <text x="110" y="53" text-anchor="middle" font-size="13" fill="#334155">Cung cấp introduce()</text>
+  </g>
+</svg>

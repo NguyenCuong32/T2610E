@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="241" viewBox="0 0 760 241" role="img" aria-labelledby="title desc">
+  <title id="title">Trừu tượng</title>
+  <desc id="desc">Shape khai báo area(). printArea() dùng kiểu Shape. Rectangle triển khai area(). Chiều rộng × chiều cao. Circle triển khai area(). π × bán kính².</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="760" height="100%" rx="16" fill="#f1f5f9"/>
+  <text x="24" y="38" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Trừu tượng</text>
+  <path d="M345 136 H370 V92 H395 M370 136 V182 H395" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <g transform="translate(24 99)" font-family="Segoe UI, sans-serif">
+    <rect width="321" height="74" rx="12" fill="#dbeafe" stroke="#94a3b8"/>
+    <text x="160.5" y="30" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Shape khai báo area()</text>
+    <text x="160.5" y="53" text-anchor="middle" font-size="13" fill="#334155">printArea() dùng kiểu Shape</text>
+  </g>
+  <g transform="translate(399 55)" font-family="Segoe UI, sans-serif">
+    <rect width="321" height="74" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+    <text x="160.5" y="30" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Rectangle triển khai area()</text>
+    <text x="160.5" y="53" text-anchor="middle" font-size="13" fill="#334155">Chiều rộng × chiều cao</text>
+  </g>
+  <g transform="translate(399 145)" font-family="Segoe UI, sans-serif">
+    <rect width="321" height="74" rx="12" fill="#ffffff" stroke="#94a3b8"/>
+    <text x="160.5" y="30" text-anchor="middle" font-size="16" font-weight="600" fill="#0f172a">Circle triển khai area()</text>
+    <text x="160.5" y="53" text-anchor="middle" font-size="13" fill="#334155">π × bán kính²</text>
+  </g>
+</svg>
