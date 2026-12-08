@@ -2,6 +2,7 @@ package com.fpt;
 
 public class Main {
     public static void main(String[] args) {
+        System.out.println("Demo github");
         System.out.println("Bai tap 1: Tinh dien tich va chu vi hinh vuong");
         Square square = new Square(5);
         System.out.println("Dien tich hinh vuong: " + square.area());
