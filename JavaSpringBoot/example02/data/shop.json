@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {"id": 1, "name": "Thiết bị nhập"},
+    {"id": 2, "name": "Phụ kiện"}
+  ],
+  "products": [
+    {"id": 1, "name": "Bàn phím", "price": 350000, "stock": 10, "categoryId": 1},
+    {"id": 2, "name": "Chuột không dây", "price": 180000, "stock": 8, "categoryId": 1},
+    {"id": 3, "name": "Cáp USB-C", "price": 90000, "stock": 15, "categoryId": 2},
+    {"id": 4, "name": "Đế laptop", "price": 250000, "stock": 0, "categoryId": 2}
+  ],
+  "customers": [
+    {"id": 1, "name": "Nguyễn Minh", "phone": "0900000001"},
+    {"id": 2, "name": "Trần An", "phone": "0900000002"}
+  ],
+  "orders": []
+}
