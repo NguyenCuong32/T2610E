@@ -1,0 +1,13 @@
+[ {
+  "id" : 1,
+  "name" : "Bàn phím",
+  "price" : 350000
+}, {
+  "id" : 2,
+  "name" : "Chuột không dây",
+  "price" : 180000
+}, {
+  "id" : 3,
+  "name" : "iPhone",
+  "price" : 1000
+} ]
