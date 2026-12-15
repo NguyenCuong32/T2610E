@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Student Management",
+      "request": "launch",
+      "mainClass": "com.example.studentmanagement.StudentManagementApplication",
+      "projectName": "student-management"
+    }
+  ]
+}
