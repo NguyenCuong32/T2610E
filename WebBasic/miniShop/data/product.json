@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p001",
+    "name": "Tai nghe Bluetooth Pro",
+    "description": "Âm thanh rõ nét, pin 30 giờ, chống ồn chủ động.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+    "sold": 128,
+    "stock": 24,
+    "rating": 4.6,
+    "price": 1290000
+  },
+  {
+    "id": "p002",
+    "name": "Bàn phím cơ Mini",
+    "description": "Thiết kế 68 phím nhỏ gọn, switch êm và đèn RGB.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800",
+    "sold": 96,
+    "stock": 18,
+    "rating": 4.6,
+    "price": 890000
+  },
+  {
+    "id": "p003",
+    "name": "Chuột không dây Ergonomic",
+    "description": "Cầm thoải mái, kết nối kép Bluetooth và USB receiver.",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800",
+    "sold": 74,
+    "stock": 31,
+    "rating": 4.5,
+    "price": 490000
+  },
+  {
+    "id": "p004",
+    "name": "Loa di động SoundBox",
+    "description": "Âm bass mạnh, chống nước IPX7, phù hợp dã ngoại.",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800",
+    "sold": 53,
+    "stock": 12,
+    "rating": 4.7,
+    "price": 1590000
+  },
+  {
+    "id": "p005",
+    "name": "Đồng hồ thông minh FitTime",
+    "description": "Theo dõi sức khỏe, màn hình AMOLED và pin 10 ngày.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",
+    "sold": 61,
+    "stock": 20,
+    "rating": 4.4,
+    "price": 1190000
+  },
+  {
+    "id": "p006",
+    "name": "Webcam Full HD",
+    "description": "Hình ảnh 1080p cho học tập và họp trực tuyến.",
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=800",
+    "sold": 42,
+    "stock": 16,
+    "rating": 4.6,
+    "price": 750000
+  }
+]
