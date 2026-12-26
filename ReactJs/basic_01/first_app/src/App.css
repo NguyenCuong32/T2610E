@@ -27,6 +27,13 @@
 .App-link {
   color: #61dafb;
 }
+.avata-list{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
 
 @keyframes App-logo-spin {
   from {
