@@ -1,2 +1,4 @@
 Webs/node_modules/*
 Webs/dist/assets/*
+ReactJs/basic_01/first_app/node_modules/*
+ReactJs/basic_01/second_app/node_modules/*
