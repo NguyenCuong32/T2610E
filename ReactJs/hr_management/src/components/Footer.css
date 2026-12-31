@@ -1,0 +1,23 @@
+.site-footer {
+    border-top: 1px solid #e5eaf2;
+    background: #ffffff;
+    color: #667085;
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1320px;
+    min-height: 96px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+
+.footer-brand { margin: 0 0 4px; color: #172033; font-size: 14px; font-weight: 750; }
+.footer-description, .copyright { margin: 0; font-size: 12px; }
+
+@media (max-width: 620px) {
+    .footer-inner { display: block; padding: 24px 16px; }
+    .copyright { margin-top: 16px; }
+}

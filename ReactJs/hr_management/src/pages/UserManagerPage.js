@@ -14,7 +14,7 @@ function UserManagerPage({ users }) {
     }, []);
 
     return (
-        <main className="user-manager-page">
+        <main className="user-manager-page" id="team">
             <h1>User Manager</h1>
             {users.map(user => (
                 <User key={user.id} user={user} onDetail={setSelectedUser} />
