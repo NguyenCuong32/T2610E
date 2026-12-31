@@ -3,18 +3,21 @@
     "id": 1,
     "name": "Nguyen Van A",
     "title": "Software Engineer",
-    "location": "Ho Chi Minh City"
+    "location": "Ho Chi Minh City",
+    "image":"./avatas/focaccia.jpg"
   },
   {
     "id": 2,
     "name": "Tran Thi B",
     "title": "Product Manager",
-    "location": "Ha Noi"
+    "location": "Ha Noi",
+    "image":"./avatas/funghi.jpg"
   },
   {
     "id": 3,
     "name": "Le Van Nam",
     "title": "Designer",
-    "location": "New York"
+    "location": "New York",
+    "image":"./avatas/salamino.jpg"
   }
 ]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "code": "NV001",
+    "fullname": "Nguyễn Văn An",
+    "title": "Software Engineer",
+    "location": "Hồ Chí Minh",
+    "email": "an.nguyen@example.com",
+    "phone": "0901234567",
+    "image": "https://i.pravatar.cc/150?img=11",
+    "education": ["Đại học Bách Khoa TP.HCM – Kỹ thuật phần mềm (2015–2019)", "Chứng chỉ AWS Certified Developer – Associate (2022)"],
+    "experience": ["Software Engineer tại TechViet (2019–2022)", "Senior Software Engineer tại Nova Solutions (2022–nay)"],
+    "achievements": ["Nhân viên xuất sắc năm 2023", "Đóng góp chính cho dự án chuyển đổi hệ thống thanh toán"]
+  },
+  {
+    "id": 2,
+    "code": "NV002",
+    "fullname": "Trần Thị Bình",
+    "title": "Product Manager",
+    "location": "Hà Nội",
+    "email": "binh.tran@example.com",
+    "phone": "0912345678",
+    "image": "https://i.pravatar.cc/150?img=47",
+    "education": ["Đại học Ngoại thương – Quản trị kinh doanh (2014–2018)", "Product Management Bootcamp (2020)"],
+    "experience": ["Business Analyst tại FinPro (2018–2020)", "Product Manager tại CloudBase (2020–nay)"],
+    "achievements": ["Ra mắt thành công 3 sản phẩm số", "Tăng tỷ lệ giữ chân người dùng 25% trong năm 2024"]
+  },
+  {
+    "id": 3,
+    "code": "NV003",
+    "fullname": "Lê Hoàng Nam",
+    "title": "UI/UX Designer",
+    "location": "Đà Nẵng",
+    "email": "nam.le@example.com",
+    "phone": "0923456789",
+    "image": "https://i.pravatar.cc/150?img=13",
+    "education": ["Đại học Kiến trúc Đà Nẵng – Thiết kế đồ họa (2016–2020)", "Google UX Design Certificate (2021)"],
+    "experience": ["Visual Designer tại Creative Hub (2020–2022)", "UI/UX Designer tại Nova Solutions (2022–nay)"],
+    "achievements": ["Giải thưởng thiết kế trải nghiệm người dùng 2023", "Xây dựng design system dùng chung cho 5 sản phẩm"]
+  },
+  {
+    "id": 4,
+    "code": "NV004",
+    "fullname": "Phạm Minh Châu",
+    "title": "Human Resources Specialist",
+    "location": "Hồ Chí Minh",
+    "email": "chau.pham@example.com",
+    "phone": "0934567890",
+    "image": "https://i.pravatar.cc/150?img=5",
+    "education": ["Đại học Kinh tế TP.HCM – Quản trị nhân lực (2015–2019)", "Chứng chỉ SHRM-CP (2022)"],
+    "experience": ["HR Officer tại Green Group (2019–2021)", "Human Resources Specialist tại Nova Solutions (2021–nay)"],
+    "achievements": ["Xây dựng quy trình onboarding mới", "Giảm 30% thời gian tuyển dụng trung bình"]
+  },
+  {
+    "id": 5,
+    "code": "NV005",
+    "fullname": "Võ Quốc Huy",
+    "title": "QA Engineer",
+    "location": "Hà Nội",
+    "email": "huy.vo@example.com",
+    "phone": "0945678901",
+    "image": "https://i.pravatar.cc/150?img=12",
+    "education": ["Đại học Công nghệ TP.HCM – Công nghệ thông tin (2016–2020)", "ISTQB Certified Tester (2021)"],
+    "experience": ["QA Engineer tại AppWorks (2020–2023)", "QA Engineer tại Nova Solutions (2023–nay)"],
+    "achievements": ["Phát hiện hơn 200 lỗi nghiêm trọng trước phát hành", "Thiết lập bộ kiểm thử tự động cho sản phẩm chủ lực"]
+  },
+  {
+    "id": 6,
+    "code": "NV006",
+    "fullname": "Đặng Ngọc Mai",
+    "title": "Marketing Executive",
+    "location": "Cần Thơ",
+    "email": "mai.dang@example.com",
+    "phone": "0956789012",
+    "image": "https://i.pravatar.cc/150?img=9",
+    "education": ["Đại học Cần Thơ – Marketing (2017–2021)", "Google Analytics Certification (2022)"],
+    "experience": ["Marketing Coordinator tại Mekong Media (2021–2023)", "Marketing Executive tại Nova Solutions (2023–nay)"],
+    "achievements": ["Tăng 40% lượng khách hàng tiềm năng từ chiến dịch số", "Đạt giải chiến dịch marketing sáng tạo năm 2024"]
+  }
+]

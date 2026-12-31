@@ -2,7 +2,7 @@ import './AvataNew.css';
 function AvataNew({avata}) {
     return (
         <div className ="avata" style={{ width: '300px', height: '300px', border: '1px solid #ccc', padding: '10px', textAlign: 'center' ,borderRadius:'8px' }}>
-            <img style={{ width: '120px', height: '120px', borderRadius: '64px' }} src="./avatas/focaccia.jpg" alt="Product Image" />
+            <img style={{ width: '120px', height: '120px', borderRadius: '64px' }} src={avata.image} alt="Product Image" />
             <br />
             <b>{avata.name}</b>
             <p>{avata.title}</p>
